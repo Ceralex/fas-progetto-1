@@ -23,7 +23,7 @@ I dataset sono stati scaricati da https://www.kaggle.com/datasets/sumitrodatta/n
 
 l progetto è configurato per essere eseguito facilmente tramite Docker, garantendo che tutte le dipendenze siano configurate correttamente.
 
-### Prerequisiti
+### Prerequisiti
 Docker e Docker compose installati sul proprio sistema.
 
 `docker compose up`
